@@ -1,0 +1,32 @@
+{
+    "compileOnSave": false,
+    "compilerOptions": {
+        "baseUrl": ".",
+        "declaration": true,
+        "esModuleInterop": true,
+        "jsx": "react",
+        "lib": [
+            "DOM",
+            "DOM.Iterable",
+            "esnext"
+        ],
+        "module": "ESNext",
+        "moduleResolution": "bundler",
+        "rootDir": ".",
+        "skipLibCheck": true,
+        "sourceMap": true,
+        "strictNullChecks": true,
+        "target": "ESNext",
+        "types": [
+            "node"
+        ],
+        "typeRoots": [
+            "../node_modules/@types",
+            "../node_modules/@dynatrace"
+        ]
+    },
+    "exclude": [
+        "node_modules",
+        "dist"
+    ]
+}

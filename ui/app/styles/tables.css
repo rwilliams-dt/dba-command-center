@@ -1,0 +1,49 @@
+/* Add visible column/row separators and breathing room to all DataTables. */
+
+[role="row"]>[role="columnheader"],
+[role="row"]>[role="cell"] {
+    border-right: 1px solid var(--dt-colors-border-neutral-default, rgba(127, 127, 127, 0.35)) !important;
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+    padding-top: 8px !important;
+    padding-bottom: 8px !important;
+    vertical-align: top !important;
+}
+
+[role="row"]>[role="columnheader"]:last-child,
+[role="row"]>[role="cell"]:last-child {
+    border-right: none !important;
+}
+
+[role="row"] {
+    border-bottom: 1px solid var(--dt-colors-border-neutral-default, rgba(127, 127, 127, 0.35)) !important;
+}
+
+[role="columnheader"] {
+    font-weight: 600 !important;
+    background: var(--dt-colors-background-container-neutral-default, rgba(127, 127, 127, 0.08)) !important;
+}
+
+/*
+ * Force the user-action (3-dot) menu to the RIGHT side of every column header
+ * and cell, even for numeric / right-aligned columns where Strato would
+ * otherwise flip it to the left so it doesn't overlap the value.
+ *
+ * Strato uses hashed (vanilla-extract) class names:
+ *   - the trigger button class starts with "_duopj9"
+ *   - the right-aligned flag class starts with "_yj6voi0"
+ * We match by partial class to survive minor version bumps within v3.x.
+ *
+ * Strato hides the trigger by default and reveals it on hover — we keep that
+ * behavior, just override the position.
+ */
+[class*="duopj9"] {
+    left: auto !important;
+    right: var(--dt-spacings-size-2, 4px) !important;
+}
+
+/* Make sure the cell/header has space on the right for the 3-dot button. */
+[role="columnheader"],
+[role="cell"] {
+    padding-right: 28px !important;
+}

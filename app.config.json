@@ -1,0 +1,31 @@
+{
+    "environmentUrl": "https://jiw90252.sprint.apps.dynatracelabs.com",
+    "app": {
+        "name": "Database Operations Center",
+        "version": "0.1.45",
+        "id": "my.dba.command.center",
+        "description": "DBA command center for SQL Server, databases, and DB hosts.",
+        "scopes": [
+            {
+                "name": "storage:logs:read",
+                "comment": "View logs"
+            },
+            {
+                "name": "storage:metrics:read",
+                "comment": "View metrics"
+            },
+            {
+                "name": "storage:entities:read",
+                "comment": "View entities"
+            },
+            {
+                "name": "storage:buckets:read",
+                "comment": "View buckets"
+            },
+            {
+                "name": "storage:events:read",
+                "comment": "View events (Davis problems)"
+            }
+        ]
+    }
+}

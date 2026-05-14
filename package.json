@@ -1,0 +1,40 @@
+{
+    "name": "dba-command-center",
+    "version": "0.1.0",
+    "description": "DBA command center across Overview, Wait Analysis, Databases, and DB Hosts.",
+    "scripts": {
+        "build": "dt-app build",
+        "start": "dt-app dev",
+        "uninstall": "dt-app uninstall",
+        "deploy": "dt-app deploy",
+        "update": "dt-app update",
+        "info": "dt-app info",
+        "help": "dt-app help"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "@dynatrace-sdk/app-environment": "^1.1.4",
+        "@dynatrace-sdk/client-query": "^1.21.2",
+        "@dynatrace-sdk/error-handlers": "^1.3.1",
+        "@dynatrace-sdk/navigation": "^2.2.0",
+        "@dynatrace-sdk/react-hooks": "^1.6.0",
+        "@dynatrace/strato-components": "^3.0.1",
+        "@dynatrace/strato-components-preview": "^3.0.1",
+        "@dynatrace/strato-design-tokens": "^1.3.1",
+        "@dynatrace/strato-icons": "^2.0.0",
+        "react": "^18.3.1",
+        "react-dom": "^18.3.1",
+        "react-intl": "6.6.2",
+        "react-router-dom": "^6.22.2"
+    },
+    "devDependencies": {
+        "dt-app": "^1.9.0",
+        "@types/node": "^24.7.0",
+        "@types/react": "^18.3.20",
+        "@types/react-dom": "^18.3.5",
+        "typescript": "^5.9.3"
+    }
+}
